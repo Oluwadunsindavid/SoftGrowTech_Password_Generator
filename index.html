@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator Project</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Blob for the background -->
+    <div class="bg-animations">
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+    </div>
+    <div class="container">
+      <h1>Password generator</h1>
+
+      <div class="output">
+        <span id="password">Generated Password</span>
+        <button class="copy" id="copyBtn">copy</button>
+      </div>
+
+      <!------ Settings section where users can adjust password length ------------->
+
+      <div class="settings">
+        <div class="range-group">
+          <label for="length"
+            >Length:
+            <!---Gives users range of 16 to 32-->
+            <span id="lengthVal">12</span>
+          </label>
+          <input type="range" min="6" max="32" value="12" class="range-fill" id="length" />
+        </div>
+        <!-- To allow users select the type of characters they want. -->
+        <div class="checkboxes">
+          <label><input type="checkbox" id="lower" />Lowercase</label>
+          <label><input type="checkbox" id="upper" />Uppercase</label>
+          <label><input type="checkbox" id="numbers" />Numbers</label>
+          <label><input type="checkbox" id="symbols" />Symbols</label>
+        </div>
+      </div>
+
+      <button class="btn" id="generatedBtn">Generate Password</button>
+      <!-- To determine how strong the password is -->
+      <div class="strength">
+        <span id="strengthText">Strength: Weak</span>
+      </div>
+      <div class="strength-bar">
+        <div id="bar"></div>
+      </div>
+    </div>
+    <div class="toast" id="toast">Copied!</div>
+    <script src="script.js"></script>
+  </body>
+</html>
